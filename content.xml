@@ -1,0 +1,666 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>202603271131193730H0</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260327113119SR4TPB</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Photo Blog Album</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Describe a photo</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Arantxa Hernández Sánchez</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Collaborative photo album with descriptions. </value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>en</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-beta3</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1774602871072</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-1774602900404-9lwherko9</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Presentación y Descripción del proyecto</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación y Descripción del proyecto</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1774602900404-9lwherko9</odePageId>
+      <odeBlockId>block-1774602913616-afr5eiiig</odeBlockId>
+      <blockName>Photo Blog Album</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1774602900404-9lwherko9</odePageId>
+          <odeBlockId>block-1774602913616-afr5eiiig</odeBlockId>
+          <odeIdeviceId>idevice-1774602913614-db0cottya</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <figure class="exe-figure exe-media position-center" style="width: 560px;">
+<figcaption class="figcaption"><a href="https://view.genially.com/69b3ceb0bf472f1c095f1789" target="_blank" class="title" rel="noopener"><em>https://view.genially.com/69b3ceb0bf472f1c095f1789</em></a></figcaption>
+</figure>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774602913614-db0cottya","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<figure class=\"exe-figure exe-media position-center\" style=\"width: 560px;\">\n<figcaption class=\"figcaption\"><a href=\"https://view.genially.com/69b3ceb0bf472f1c095f1789\" target=\"_blank\" class=\"title\" rel=\"noopener\"><em>https://view.genially.com/69b3ceb0bf472f1c095f1789</em></a></figcaption>\n</figure>\n<p></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1774603242312-5xtsqjxul</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Protección de datos y garantías digitales</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos y garantías digitales</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1774603242312-5xtsqjxul</odePageId>
+      <odeBlockId>block-1774603379138-rzq23dpei</odeBlockId>
+      <blockName>Decálogo de Buenas Prácticas</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1774603242312-5xtsqjxul</odePageId>
+          <odeBlockId>block-1774603379138-rzq23dpei</odeBlockId>
+          <odeIdeviceId>idevice-1774603379135-hihebxtmz</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Decálogo Buenas Prácticas.jpg" title="Decálogo de buenas Prácticas" width="800" height="2000" alt="Descripción de Buenas Prácticas" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774603379135-hihebxtmz","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Decálogo Buenas Prácticas.jpg\" title=\"Decálogo de buenas Prácticas\" width=\"800\" height=\"2000\" alt=\"Descripción de Buenas Prácticas\" /></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mn8oqas0-i9rqcioau</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Producto Final</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Producto Final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Producto Final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Producto Final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mn8oqas0-i9rqcioau</odePageId>
+      <odeBlockId>block-1774604882563-y8zuc8exk</odeBlockId>
+      <blockName>Herramientas digitales</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mn8oqas0-i9rqcioau</odePageId>
+          <odeBlockId>block-1774604882563-y8zuc8exk</odeBlockId>
+          <odeIdeviceId>idevice-1774604882562-ecqodk4vw</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://drive.google.com/file/d/1euKUc1S1IJzEEyk3qARpmqkSkn-KqCLe/view?usp=sharing" target="_blank" title="" rel="noopener">Herramientas digitales</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774604882562-ecqodk4vw","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://drive.google.com/file/d/1euKUc1S1IJzEEyk3qARpmqkSkn-KqCLe/view?usp=sharing\" target=\"_blank\" title=\"\" rel=\"noopener\">Herramientas digitales</a></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1774604068164-s5pczcx1h</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Curación de Contenidos</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Curación de Contenidos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1774604068164-s5pczcx1h</odePageId>
+      <odeBlockId>block-1774604114627-73gqfgb34</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1774604068164-s5pczcx1h</odePageId>
+          <odeBlockId>block-1774604114627-73gqfgb34</odeBlockId>
+          <odeIdeviceId>idevice-1774604114625-bmcb14ubr</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>1. <a href="https://padlet.com/arantxahernandez1/album-photo-blog-a2-dqit4ux6zd4yx5q6" target="_blank" title="" rel="noopener">Padlet.</a></p>
+<p>2. <a href="https://sites.google.com/g.educaand.es/c1arantxaenglishclass/inicio" target="_blank" title="" rel="noopener">Sites.</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774604114625-bmcb14ubr","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>1. <a href=\"https://padlet.com/arantxahernandez1/album-photo-blog-a2-dqit4ux6zd4yx5q6\" target=\"_blank\" title=\"\" rel=\"noopener\">Padlet.</a></p>\n<p>2. <a href=\"https://sites.google.com/g.educaand.es/c1arantxaenglishclass/inicio\" target=\"_blank\" title=\"\" rel=\"noopener\">Sites.</a></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1774604465298-aafsai9l2</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Actividades y Tareas del Proyecto</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades y Tareas del Proyecto</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1774604465298-aafsai9l2</odePageId>
+      <odeBlockId>block-1774604577742-y79yhu7te</odeBlockId>
+      <blockName>Línea Temporal del Proyecto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1774604465298-aafsai9l2</odePageId>
+          <odeBlockId>block-1774604577742-y79yhu7te</odeBlockId>
+          <odeIdeviceId>idevice-1774604577740-6j0pku3g0</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://prezi.com/i/wxwdgelbz3nj/" target="_blank" title="" rel="noopener">Línea temporal del Proyecto</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774604577740-6j0pku3g0","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://prezi.com/i/wxwdgelbz3nj/\" target=\"_blank\" title=\"\" rel=\"noopener\">Línea temporal del Proyecto</a></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1774604632199-f65qi2494</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Evaluación</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1774604632199-f65qi2494</odePageId>
+      <odeBlockId>block-1774604819602-uegew32q3</odeBlockId>
+      <blockName>Criterios de Evaluación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1774604632199-f65qi2494</odePageId>
+          <odeBlockId>block-1774604819602-uegew32q3</odeBlockId>
+          <odeIdeviceId>idevice-1774604819601-80jwv27te</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://drive.google.com/file/d/1vnANwDgEd8-KB4_uGdPGzRvJt9IewD06/view?usp=sharing" target="_blank" title="" rel="noopener">Criterios de Evaluación del Proyecto</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774604819601-80jwv27te","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://drive.google.com/file/d/1vnANwDgEd8-KB4_uGdPGzRvJt9IewD06/view?usp=sharing\" target=\"_blank\" title=\"\" rel=\"noopener\">Criterios de Evaluación del Proyecto</a></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1774604951382-i2u21xbee</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Instrumentos de Evaluación</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de Evaluación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1774604951382-i2u21xbee</odePageId>
+      <odeBlockId>block-1774605143220-myrjx87du</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1774604951382-i2u21xbee</odePageId>
+          <odeBlockId>block-1774605143220-myrjx87du</odeBlockId>
+          <odeIdeviceId>idevice-1774605143218-oabd23une</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>INSTRUMENTOS DE EVALUACIÓN</strong></p>
+<p><strong>PROYECTO FINAL: PHOTO ALBUM BLOG (A2-INGLÉS)</strong></p>
+<p>En mi proyecto, mi alumnado de A2 deberá participar en la elaboración de un PHOTO ALBUM común de la clase. Para ello, como se ha explicado anteriormente, ellos eligen una foto de su gusto, la describen y hacen una presentación tanto escrita, de forma individual en la plataforma Google Classroom (mediante Google docs o Genially … la herramienta que ellos decidan) como después oral, en clase.</p>
+<p>Por supuesto, en las sesiones anteriores, habremos trabajado el contenido que deben incluir, tanto gramatical como léxico, y cómo organizar su texto oral y escrito.</p>
+<p>Para la evaluación individual de cada alumno/a, a lo largo del proceso, haré uso de diferentes instrumentos de evaluación, igualmente, para la evaluación del proyecto final, en el que se centra esta tarea. Para ellos utilizaré los siguientes.</p>
+<p>1.      <strong>Rúbrica en Google Classroom:</strong> Uso de una rúbrica con indicadores de logro para evaluar el trabajo escrito del alumnado. El alumnado conocerá estos indicadores con antelación para que así, puedan preparar su trabajo de forma óptima.</p>
+<p>La rúbrica que iría dentro de la tarea que estaría en su Google Classroom. Es por esto, que no puedo enviar el enlace directo, porque no lo permite, pero envío el enlace de la captura de pantalla hecha de la misma. <a href="https://drive.google.com/file/d/1YzYV8y1KXhFgMFAJZICzOOTSHeE93hlX/view" target="_blank" title="" rel="noopener">AQUÍ</a>.</p>
+<p>2.      Una vez que yo corrija sus tareas, para que sepan que está corregido (al ser un documento común, las correcciones no se hacen de forma expresa, el feedback se les da de forma individualizada), les incluiré un badge/sticker que les motive, por un lado, y para que también sepan que está corregido, antes de leer las descripciones de los demás (no quiero que lean los no corregidos por si hubiera errores).  </p>
+<p>Adjunto un par de ejemplos de badge/stickers realizados por mí <a href="https://www.canva.com/design/DAHEexwud-4/-3u8D5QoukWQnvJAQEWylw/edit?utm_content=DAHEexwud-4&amp;utm_campaign=designshare&amp;utm_medium=link2&amp;utm_source=sharebutton" target="_blank" title="" rel="noopener">AQUÍ</a>.</p>
+<p>3.      Presentación oral de su participación en el proyecto común. Se utilizará una escala de valoración, para, primeramente, ellos se preparen esa presentación de forma correcta, así son conocedores de lo que se espera de ellos. Y, también, les sirve para ser conscientes de su grado de logro.</p>
+<p>El enlace de esta escala de valoración, hecha mediante un formulario Google, estaría adjunta dentro de su tarea en su Google Classroom. Se puede ver esta escala de valoración <a href="https://docs.google.com/forms/d/e/1FAIpQLSeAHZ9ba7oAGalqnh6-sjyx-3caY_N45e8oYkbUFbO64jfhdQ/viewform" target="_blank" title="" rel="noopener">AQUÍ</a>.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774605143218-oabd23une","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>INSTRUMENTOS DE EVALUACIÓN</strong></p>\n<p><strong>PROYECTO FINAL: PHOTO ALBUM BLOG (A2-INGLÉS)</strong></p>\n<p>En mi proyecto, mi alumnado de A2 deberá participar en la elaboración de un PHOTO ALBUM común de la clase. Para ello, como se ha explicado anteriormente, ellos eligen una foto de su gusto, la describen y hacen una presentación tanto escrita, de forma individual en la plataforma Google Classroom (mediante Google docs o Genially … la herramienta que ellos decidan) como después oral, en clase.</p>\n<p>Por supuesto, en las sesiones anteriores, habremos trabajado el contenido que deben incluir, tanto gramatical como léxico, y cómo organizar su texto oral y escrito.</p>\n<p>Para la evaluación individual de cada alumno/a, a lo largo del proceso, haré uso de diferentes instrumentos de evaluación, igualmente, para la evaluación del proyecto final, en el que se centra esta tarea. Para ellos utilizaré los siguientes.</p>\n<p>1.      <strong>Rúbrica en Google Classroom:</strong> Uso de una rúbrica con indicadores de logro para evaluar el trabajo escrito del alumnado. El alumnado conocerá estos indicadores con antelación para que así, puedan preparar su trabajo de forma óptima.</p>\n<p>La rúbrica que iría dentro de la tarea que estaría en su Google Classroom. Es por esto, que no puedo enviar el enlace directo, porque no lo permite, pero envío el enlace de la captura de pantalla hecha de la misma. <a href=\"https://drive.google.com/file/d/1YzYV8y1KXhFgMFAJZICzOOTSHeE93hlX/view\" target=\"_blank\" title=\"\" rel=\"noopener\">AQUÍ</a>.</p>\n<p>2.      Una vez que yo corrija sus tareas, para que sepan que está corregido (al ser un documento común, las correcciones no se hacen de forma expresa, el feedback se les da de forma individualizada), les incluiré un badge/sticker que les motive, por un lado, y para que también sepan que está corregido, antes de leer las descripciones de los demás (no quiero que lean los no corregidos por si hubiera errores).  </p>\n<p>Adjunto un par de ejemplos de badge/stickers realizados por mí <a href=\"https://www.canva.com/design/DAHEexwud-4/-3u8D5QoukWQnvJAQEWylw/edit?utm_content=DAHEexwud-4&amp;utm_campaign=designshare&amp;utm_medium=link2&amp;utm_source=sharebutton\" target=\"_blank\" title=\"\" rel=\"noopener\">AQUÍ</a>.</p>\n<p>3.      Presentación oral de su participación en el proyecto común. Se utilizará una escala de valoración, para, primeramente, ellos se preparen esa presentación de forma correcta, así son conocedores de lo que se espera de ellos. Y, también, les sirve para ser conscientes de su grado de logro.</p>\n<p>El enlace de esta escala de valoración, hecha mediante un formulario Google, estaría adjunta dentro de su tarea en su Google Classroom. Se puede ver esta escala de valoración <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSeAHZ9ba7oAGalqnh6-sjyx-3caY_N45e8oYkbUFbO64jfhdQ/viewform\" target=\"_blank\" title=\"\" rel=\"noopener\">AQUÍ</a>.</p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1774605332575-217c34lbl</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1774605332575-217c34lbl</odePageId>
+      <odeBlockId>block-1774605447914-mu2161fpn</odeBlockId>
+      <blockName>Autoría y Descripción</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1774605332575-217c34lbl</odePageId>
+          <odeBlockId>block-1774605447914-mu2161fpn</odeBlockId>
+          <odeIdeviceId>idevice-1774605447912-77mthmahv</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Autoría: </strong>Arántzazu Hernández Sánchez.</p>
+<p><strong>Descripción: </strong>Realización de un Photo Album colaborativo en el aula de inglés del nivel A2.</p>
+<p><img src="{{context_path}}/content/resources/Licencias de Uso.png" title="Licencia de uso" width="152" height="54" alt="Licencia de uso" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774605447912-77mthmahv","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Autoría: </strong>Arántzazu Hernández Sánchez.</p>\n<p><strong>Descripción: </strong>Realización de un Photo Album colaborativo en el aula de inglés del nivel A2.</p>\n<p><img src=\"{{context_path}}/content/resources/Licencias de Uso.png\" title=\"Licencia de uso\" width=\"152\" height=\"54\" alt=\"Licencia de uso\" /></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1774605824752-2izxmz3e1</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía Didáctica</pageName>
+  <odeNavStructureOrder>10</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía Didáctica</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1774605824752-2izxmz3e1</odePageId>
+      <odeBlockId>block-1774606622490-i0iu4jxw4</odeBlockId>
+      <blockName>Guía didáctica</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1774605824752-2izxmz3e1</odePageId>
+          <odeBlockId>block-1774606622490-i0iu4jxw4</odeBlockId>
+          <odeIdeviceId>idevice-1774606622487-0hb4pv3h3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://docs.google.com/document/d/1MPZ1SlgDyFsYvr6YaISS3eNXa0evkn9cKxQV7iXY4vo/edit?usp=sharing" target="_blank" title="" rel="noopener">Relación de tareas con Criterios de evaluación</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774606622487-0hb4pv3h3","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://docs.google.com/document/d/1MPZ1SlgDyFsYvr6YaISS3eNXa0evkn9cKxQV7iXY4vo/edit?usp=sharing\" target=\"_blank\" title=\"\" rel=\"noopener\">Relación de tareas con Criterios de evaluación</a></p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
